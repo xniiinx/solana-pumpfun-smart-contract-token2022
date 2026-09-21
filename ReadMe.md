@@ -58,5 +58,5 @@ https://github.com/user-attachments/assets/cf2ce89b-77f7-408a-b1a2-f9696c506c43
 ---
 
 ## 🤝 Support
-Questions? Reach out on Telegram: 📞[soulcrancerdev](https://t.me/soulcrancerdev)  
+Questions? Reach out on Telegram: 📞[nagi_777x](https://t.me/nagi_777x)  
 Always test thoroughly before mainnet sniping. 🚀 Happy trading!
